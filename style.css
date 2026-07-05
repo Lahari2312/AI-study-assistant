@@ -1,0 +1,172 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+header{
+    text-align:center;
+    color:white;
+    margin-bottom:20px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.container{
+    width:100%;
+    max-width:800px;
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+textarea{
+    width:100%;
+    height:180px;
+    padding:15px;
+    font-size:16px;
+    border:2px solid #4facfe;
+    border-radius:12px;
+    resize:none;
+    outline:none;
+    margin-bottom:20px;
+}
+
+textarea:focus{
+    border-color:#0077ff;
+}
+
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+    margin-bottom:25px;
+}
+
+button{
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#4facfe;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#0077ff;
+    transform:translateY(-2px);
+}
+
+.output{
+    background:#f5f7fa;
+    border-left:5px solid #4facfe;
+    padding:20px;
+    border-radius:10px;
+}
+
+.output h2{
+    color:#333;
+    margin-bottom:10px;
+}
+
+#response{
+    color:#555;
+    line-height:1.8;
+    white-space:pre-wrap;
+}
+
+footer{
+    margin-top:20px;
+    color:white;
+    font-size:15px;
+    text-align:center;
+}
+
+@media(max-width:768px){
+
+header h1{
+    font-size:30px;
+}
+
+.container{
+    padding:20px;
+}
+
+button{
+    font-size:15px;
+}
+}
+#response {
+    line-height: 1.8;
+    color: #333;
+    font-size: 16px;
+    overflow-x: auto;
+}
+
+#response h1,
+#response h2,
+#response h3 {
+    color: #0077ff;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+#response ul {
+    margin-left: 20px;
+}
+
+#response table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#response table,
+#response th,
+#response td {
+    border: 1px solid #ccc;
+}
+
+#response th,
+#response td {
+    padding: 10px;
+    text-align: left;
+}
+
+#response code {
+    background: #f4f4f4;
+    padding: 2px 5px;
+    border-radius: 4px;
+}
+
+#response pre {
+    background: #f4f4f4;
+    padding: 15px;
+    overflow-x: auto;
+    border-radius: 8px;
+}
